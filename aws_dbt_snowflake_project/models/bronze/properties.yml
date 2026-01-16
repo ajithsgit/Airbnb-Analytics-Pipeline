@@ -1,0 +1,15 @@
+version: 2
+
+sources:
+  - name: staging
+    database: AIRBNB
+    schema: STAGING
+    tables:
+      - name: listings
+      - name: bookings
+      - name: hosts
+
+models:
+  - name: bronze_bookings
+    config:
+      materialized: table
