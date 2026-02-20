@@ -1,1 +1,2 @@
-select * from {{ref('silver_hosts')}}
+select *
+from {{ref('dim_listings')}}
